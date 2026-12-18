@@ -475,3 +475,181 @@ footer p { color: var(--gray); font-size: 12px; }
     scroll-behavior: auto !important;
   }
 }
+
+/* =================================
+   RS DIGITAL SHOP - VISUAL PREMIUM
+================================= */
+
+:root {
+  --red: #741c27;
+  --red-dark: #421018;
+  --gold: #d5ad61;
+  --white: #ffffff;
+  --cream: #faf8f5;
+  --text: #292323;
+  --muted: #777171;
+}
+
+/* Rolagem suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Página */
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho */
+header {
+  background: var(--white);
+  border-bottom: 1px solid #eee5dc;
+  box-shadow: 0 4px 20px #00000008;
+}
+
+/* Banner principal */
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%, #d5ad6130, transparent 30%),
+    linear-gradient(120deg, var(--red-dark), var(--red));
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 4.5rem);
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.hero p {
+  color: #f0e4df;
+  line-height: 1.8;
+}
+
+/* Títulos */
+section h2 {
+  color: var(--red-dark);
+  letter-spacing: -1px;
+}
+
+/* Catálogo */
+#products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* Cartões de produtos */
+.product-card {
+  background: white;
+  border: 1px solid #eee8df;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px #3510140b;
+  transition: transform .3s ease, box-shadow .3s ease;
+  animation: aparecer .6s ease both;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px #35101418;
+}
+
+.product-image {
+  min-height: 175px;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle, #d5ad6130, transparent 65%),
+    linear-gradient(135deg, #51131d, #8c2936);
+  color: var(--gold);
+}
+
+.product-info {
+  padding: 22px;
+}
+
+.product-info h3 {
+  color: var(--red-dark);
+  margin: 10px 0;
+}
+
+.product-info p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.price {
+  display: block;
+  color: var(--red);
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 18px 0;
+}
+
+/* Botões */
+button {
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.add-button {
+  width: 100%;
+  background: var(--red);
+  color: white;
+  border: 1px solid var(--red);
+  border-radius: 10px;
+  padding: 13px;
+  font-weight: bold;
+}
+
+.add-button:hover {
+  background: var(--red-dark);
+  transform: translateY(-2px);
+}
+
+/* Carrinho */
+.cart-button {
+  background: var(--red);
+  color: white;
+  border-radius: 50px;
+  padding: 12px 18px;
+}
+
+/* Rodapé */
+footer {
+  background: var(--red-dark);
+  color: white;
+  padding: 35px 20px;
+}
+
+/* Animações */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  #products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .product-card {
+    max-width: 100%;
+  }
+}
