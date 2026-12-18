@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RS Digital Shop: produtos digitais para social media.">
+  <title>RS Digital Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">RS<span>.</span></a>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#sobre">Sobre</a>
+  </nav>
+
+  <button class="cart-button" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+  </button>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <span class="tag">RS DIGITAL COLLECTION</span>
+      <h1>Seu conteúdo.<br><span>Seu próximo nível.</span></h1>
+      <p>
+        Produtos digitais para criar, organizar
+        e transformar sua presença nas redes sociais.
+      </p>
+      <a href="#produtos" class="main-button">Explorar coleção</a>
+    </div>
+
+    <div class="hero-decoration">
+      <div class="gold-circle">RS</div>
+      <span>CRIATIVIDADE • ESTRATÉGIA</span>
+    </div>
+  </section>
+
+  <section class="benefits">
+    <div>✦ Produtos digitais</div>
+    <div>✦ Compra via Pix</div>
+    <div>✦ Experiência simples</div>
+  </section>
+
+  <section class="products-section" id="produtos">
+    <div class="section-title">
+      <span class="tag">NOSSA COLEÇÃO</span>
+      <h2>Produtos digitais</h2>
+      <p>Escolha os recursos para seu próximo projeto.</p>
+    </div>
+
+    <div class="products-grid" id="products-grid"></div>
+  </section>
+
+  <section class="about" id="sobre">
+    <span class="tag">SOBRE A RS</span>
+    <h2>Criatividade com estratégia.</h2>
+    <p>
+      A RS Digital Shop reúne materiais digitais
+      para social medias, criadores de conteúdo
+      e empreendedores.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <a href="#" class="logo">RS<span>.</span></a>
+  <p>© 2026 RS Digital Shop</p>
+</footer>
+
+<!-- CARRINHO -->
+<div class="overlay" id="overlay" onclick="toggleCart(false)"></div>
+
+<aside class="cart-panel" id="cart-panel">
+  <div class="cart-header">
+    <h2>Meu carrinho</h2>
+    <button class="close-button" onclick="toggleCart(false)">✕</button>
+  </div>
+
+  <div id="cart-items" class="cart-items"></div>
+
+  <div class="cart-footer">
+    <div class="total">
+      <span>Total</span>
+      <strong id="cart-total">R$ 0,00</strong>
+    </div>
+    <button class="checkout-button" onclick="checkout()">
+      Continuar para Pix
+    </button>
+  </div>
+</aside>
+
+<!-- PAGAMENTO PIX -->
+<div class="modal-overlay" id="pix-modal">
+  <section class="pix-modal">
+    <button class="close-button modal-close" onclick="closePix()">✕</button>
+
+    <span class="tag">PAGAMENTO</span>
+    <h2>Finalize seu pedido</h2>
+
+    <div class="payment-total">
+      <span>Valor do pedido</span>
+      <strong id="pix-total">R$ 0,00</strong>
+    </div>
+
+    <div class="pix-icon">◆</div>
+    <h3>Pagamento via Pix</h3>
+    <p class="muted">
+      Utilize a chave abaixo no aplicativo do seu banco.
+    </p>
+
+    <div class="pix-key">
+      <span id="pix-key">61995017354</span>
+      <button onclick="copyPix()">Copiar</button>
+    </div>
+
+    <p class="notice">
+      Antes de confirmar a transferência, confira o nome
+      do destinatário e o valor no aplicativo do banco.
+    </p>
+
+    <button class="checkout-button" onclick="pixInstructions()">
+      Entendi
+    </button>
+
+    <p class="payment-warning">
+      Esta versão não confirma pagamentos nem libera
+      produtos automaticamente. O botão acima não realiza
+      uma transferência.
+    </p>
+  </section>
+</div>
+
+<div class="toast" id="toast"></div>
+
+</body>
+</html>
