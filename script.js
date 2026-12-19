@@ -500,7 +500,7 @@ function openWhatsApp(event) {
     if (event) event.preventDefault();
 
     if (!WHATSAPP_NUMBER) {
-        showToast("Configure o número comercial no JavaScript.");
+        showToast("(61)995017354");
         return;
     }
 
