@@ -3,309 +3,510 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="RS Digital Shop: produtos digitais para transformar suas ideias.">
-  <title>RS Digital Shop | Sua loja digital</title>
+  <meta name="description" content="RS Studio | Loja de produtos digitais, Social Media, Marketing e Design.">
+  <title>RS Studio | Loja Criativa & Social Media</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
-  <div class="announcement">
-    <span>RS DIGITAL SHOP</span>
-    <span>Seu próximo projeto começa aqui.</span>
+  <div class="loader" id="loader">
+    <div class="loader-logo">RS<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+    <p>CRIATIVIDADE EM MOVIMENTO</p>
   </div>
 
-  <header class="header">
-    <a href="#" class="logo" data-page="home">
-      <span class="logo-symbol">RS</span>
-      <span class="logo-name">DIGITAL <b>SHOP</b></span>
-    </a>
+  <div class="cursor-glow"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+  <header class="header" id="header">
+    <a href="#inicio" class="logo">RS<span>.</span><small>STUDIO</small></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
 
     <nav class="navigation" id="navigation">
-      <a href="#" class="nav-link active" data-page="home">Início</a>
-      <a href="#" class="nav-link" data-page="catalog">Produtos</a>
-      <a href="#" class="nav-link" data-page="about">Sobre</a>
-      <a href="#" class="nav-link" data-page="contact">Contato</a>
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#loja">Loja</a>
+      <a href="#processo">Processo</a>
+      <a href="#contato" class="nav-contact">Vamos conversar</a>
+      <button class="cart-trigger" id="cartTrigger" type="button" aria-label="Abrir carrinho">
+        Carrinho <span id="cartCount">0</span>
+      </button>
     </nav>
-
-    <div class="header-actions">
-      <button class="icon-button" id="favoritesButton" aria-label="Favoritos">
-        ♡ <span class="counter" id="favoriteCount">0</span>
-      </button>
-      <button class="icon-button" id="accountButton" aria-label="Minha conta">♙</button>
-      <button class="cart-button" id="cartButton">
-        <span>🛒</span> Carrinho <span class="counter" id="cartCount">0</span>
-      </button>
-    </div>
   </header>
 
   <main>
-    <!-- INÍCIO -->
-    <section class="page active" id="page-home">
-      <section class="hero">
-        <div class="hero-content reveal">
-          <span class="eyebrow"><span></span> EXCLUSIVIDADE DIGITAL</span>
-          <h1>Ideias que<br>se transformam em <em>resultados.</em></h1>
-          <p>Descubra produtos digitais selecionados para deixar seus projetos mais criativos, profissionais e organizados.</p>
-          <div class="hero-actions">
-            <button class="primary-button" data-go="catalog">EXPLORAR PRODUTOS <span>↗</span></button>
-            <button class="text-button" data-go="about">Conheça a loja</button>
-          </div>
-          <div class="hero-note">
-            <span class="gold-line"></span>
-            <span>CRIATIVIDADE • QUALIDADE • INOVAÇÃO</span>
-          </div>
+    <section class="hero" id="inicio">
+      <div class="hero-background">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="grid-pattern"></div>
+      </div>
+
+      <div class="hero-content reveal">
+        <span class="eyebrow"><i></i> SOCIAL MEDIA & MARKETING DIGITAL</span>
+
+        <h1>
+          Sua marca merece
+          <span class="gradient-text">ser inesquecível.</span>
+        </h1>
+
+        <p>
+          Estratégia, criatividade e design para transformar
+          sua presença digital em uma marca com identidade.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#loja" class="button button-primary">Explorar loja <span>↗</span></a>
+          <a href="#servicos" class="button button-outline">Conhecer serviços</a>
         </div>
 
-        <div class="hero-visual reveal">
-          <div class="hero-orbit orbit-one"></div>
-          <div class="hero-orbit orbit-two"></div>
-          <div class="hero-card">
-            <span class="hero-card-label">RS DIGITAL SHOP</span>
-            <div class="hero-card-monogram">RS</div>
-            <div class="hero-card-bottom">
-              <span>EXPERIÊNCIA DIGITAL</span>
-              <span>2026</span>
+        <div class="hero-stats">
+          <div><strong>360°</strong><small>Visão estratégica</small></div>
+          <div><strong>100%</strong><small>Criatividade</small></div>
+          <div><strong>RS</strong><small>Identidade própria</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="visual-circle circle-large"></div>
+        <div class="visual-circle circle-small"></div>
+
+        <div class="floating-card card-main">
+          <div class="mock-header">
+            <div class="mock-avatar">RS</div>
+            <div><strong>rs.studio</strong><small>Marketing & Design</small></div>
+            <span>•••</span>
+          </div>
+
+          <div class="mock-art">
+            <span>YOUR BRAND.</span>
+            <strong>YOUR<br>FUTURE.</strong>
+            <small>ESTRATÉGIA QUE CONECTA.</small>
+            <div class="mock-decoration">RS</div>
+          </div>
+
+          <div class="mock-actions">
+            <span>♡</span><span>▢</span><span>➤</span>
+            <span class="mock-save">♧</span>
+          </div>
+          <p><strong>rs.studio</strong> Sua marca em outro nível.</p>
+        </div>
+
+        <div class="floating-tag tag-top">✦ DESIGN CRIATIVO</div>
+        <div class="floating-tag tag-bottom">ESTRATÉGIA DIGITAL ↗</div>
+      </div>
+    </section>
+
+    <section class="marquee">
+      <div class="marquee-track">
+        <span>DESIGN</span><i>✦</i><span>ESTRATÉGIA</span><i>✦</i>
+        <span>CRIATIVIDADE</span><i>✦</i><span>CONTEÚDO</span><i>✦</i>
+        <span>POSICIONAMENTO</span><i>✦</i>
+        <span>DESIGN</span><i>✦</i><span>ESTRATÉGIA</span><i>✦</i>
+        <span>CRIATIVIDADE</span><i>✦</i><span>CONTEÚDO</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="section about-section" id="sobre">
+      <div class="section-heading reveal">
+        <span class="eyebrow">01 / QUEM SOMOS</span>
+        <h2>Ideias que ganham<br><span class="gradient-text">forma e propósito.</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="lead">O RS Studio é um espaço criativo dedicado à comunicação digital.</p>
+          <p>
+            Trabalhamos com criação de conteúdo, design e estratégias
+            para ajudar marcas a construírem uma presença digital
+            mais organizada, profissional e autêntica.
+          </p>
+          <p>
+            Cada projeto é pensado para comunicar uma mensagem,
+            transmitir personalidade e criar conexão com o público.
+          </p>
+          <a href="#contato" class="text-link">Vamos criar algo juntos <span>↗</span></a>
+        </div>
+
+        <div class="about-visual reveal">
+          <div class="about-glass">
+            <span class="about-monogram">RS</span>
+            <span class="about-caption">CREATIVE STUDIO</span>
+            <div class="about-orbit"></div>
+            <div class="about-orbit orbit-two"></div>
+          </div>
+          <div class="about-sticker">IDEIAS<br>SEM LIMITES ✦</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="servicos">
+      <div class="section-heading centered reveal">
+        <span class="eyebrow">02 / O QUE FAZEMOS</span>
+        <h2>Soluções para sua<br><span class="gradient-text">marca crescer.</span></h2>
+        <p>Da primeira ideia à publicação, cada detalhe importa.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-icon">✳</div>
+          <span class="service-number">01</span>
+          <h3>Design para redes sociais</h3>
+          <p>Posts, carrosséis, stories, capas de Reels, banners e artes promocionais.</p>
+          <div class="service-tags"><span>Posts</span><span>Stories</span><span>Carrosséis</span></div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">◈</div>
+          <span class="service-number">02</span>
+          <h3>Gestão de redes sociais</h3>
+          <p>Organização do perfil, calendário editorial, planejamento e acompanhamento de conteúdo.</p>
+          <div class="service-tags"><span>Planejamento</span><span>Organização</span></div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">✦</div>
+          <span class="service-number">03</span>
+          <h3>Identidade visual</h3>
+          <p>Paleta de cores, tipografia, elementos gráficos e direção visual para marcas.</p>
+          <div class="service-tags"><span>Branding</span><span>Identidade</span></div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">▷</div>
+          <span class="service-number">04</span>
+          <h3>Vídeos e Reels</h3>
+          <p>Edição de vídeos curtos, legendas, cortes e conteúdos promocionais.</p>
+          <div class="service-tags"><span>Reels</span><span>Edição</span></div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">⌘</div>
+          <span class="service-number">05</span>
+          <h3>Marketing de conteúdo</h3>
+          <p>Ideias de conteúdo, linhas editoriais, campanhas e comunicação estratégica.</p>
+          <div class="service-tags"><span>Conteúdo</span><span>Campanhas</span></div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">↗</div>
+          <span class="service-number">06</span>
+          <h3>Consultoria digital</h3>
+          <p>Análise de perfil, sugestões de melhorias e direcionamento de comunicação.</p>
+          <div class="service-tags"><span>Análise</span><span>Estratégia</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="loja">
+      <div class="section-heading reveal">
+        <span class="eyebrow">03 / LOJA RS STUDIO</span>
+        <h2>Recursos para sua<br><span class="gradient-text">marca acontecer.</span></h2>
+        <p>Materiais digitais, kits criativos e serviços para organizar e fortalecer sua presença online.</p>
+      </div>
+
+      <div class="shop-toolbar reveal">
+        <div class="shop-filters" role="group" aria-label="Filtrar produtos">
+          <button class="shop-filter active" data-shop-filter="todos" type="button">Todos</button>
+          <button class="shop-filter" data-shop-filter="templates" type="button">Templates</button>
+          <button class="shop-filter" data-shop-filter="planejamento" type="button">Planejamento</button>
+          <button class="shop-filter" data-shop-filter="branding" type="button">Identidade visual</button>
+          <button class="shop-filter" data-shop-filter="servicos" type="button">Serviços</button>
+        </div>
+        <label class="shop-search-wrap">
+          <span class="sr-only">Buscar na loja</span>
+          <input id="shopSearch" type="search" placeholder="Buscar produto...">
+        </label>
+      </div>
+
+      <div class="shop-grid" id="shopGrid">
+        <article class="shop-product reveal" data-category="templates" data-name="Pack de templates para Instagram">
+          <div class="product-art product-art-one"><span>RS DIGITAL</span><strong>INSTAGRAM<br>TEMPLATES</strong><small>EDITÁVEIS NO CANVA</small><b>01</b></div>
+          <div class="product-details">
+            <span class="product-category">TEMPLATES</span>
+            <h3>Pack de Templates para Instagram</h3>
+            <p>Modelos editáveis para posts e stories.</p>
+            <div class="product-buy">
+              <strong>R$ 29,90</strong>
+              <button class="add-to-cart" data-product="templates-instagram" type="button">Adicionar <span>+</span></button>
             </div>
           </div>
-          <div class="floating-tag tag-top">✦ DESIGN PREMIUM</div>
-          <div class="floating-tag tag-bottom">CRIATIVIDADE SEM LIMITES</div>
-        </div>
-      </section>
+        </article>
 
-      <section class="benefits">
-        <div class="benefit"><span class="benefit-icon">✧</span><div><strong>Produtos digitais</strong><small>Praticidade para seus projetos</small></div></div>
-        <div class="benefit"><span class="benefit-icon">◇</span><div><strong>Compra simplificada</strong><small>Uma experiência fácil e intuitiva</small></div></div>
-        <div class="benefit"><span class="benefit-icon">✦</span><div><strong>Visual profissional</strong><small>Recursos para suas ideias</small></div></div>
-      </section>
-
-      <section class="section featured-section">
-        <div class="section-heading">
-          <div>
-            <span class="eyebrow">SELEÇÃO ESPECIAL</span>
-            <h2>Escolhas em <em>destaque.</em></h2>
+        <article class="shop-product reveal" data-category="templates" data-name="Kit de Stories">
+          <div class="product-art product-art-two"><span>STORIES KIT</span><strong>STORIES<br>QUE CONECTAM</strong><small>PACK EDITÁVEL</small><b>02</b></div>
+          <div class="product-details">
+            <span class="product-category">TEMPLATES</span>
+            <h3>Kit de Stories</h3>
+            <p>Layouts para divulgar, engajar e apresentar produtos.</p>
+            <div class="product-buy">
+              <strong>R$ 19,90</strong>
+              <button class="add-to-cart" data-product="kit-stories" type="button">Adicionar <span>+</span></button>
+            </div>
           </div>
-          <button class="text-button" data-go="catalog">Ver todos os produtos ↗</button>
-        </div>
-        <div class="product-grid" id="featuredProducts"></div>
-      </section>
+        </article>
 
-      <section class="promo-banner">
-        <div>
-          <span class="eyebrow">RS DIGITAL SHOP</span>
-          <h2>Seu próximo projeto merece um toque especial.</h2>
-          <p>Explore nossa seleção de produtos digitais.</p>
-        </div>
-        <button class="light-button" data-go="catalog">Explorar catálogo ↗</button>
-        <div class="promo-decoration">RS</div>
-      </section>
-    </section>
+        <article class="shop-product reveal" data-category="planejamento" data-name="Planner de Social Media">
+          <div class="product-art product-art-three"><span>CONTENT PLANNER</span><strong>PLANEJE.<br>CRIE.<br>PUBLIQUE.</strong><small>ORGANIZAÇÃO DIGITAL</small><b>03</b></div>
+          <div class="product-details">
+            <span class="product-category">PLANEJAMENTO</span>
+            <h3>Planner de Social Media</h3>
+            <p>Organize tarefas, conteúdos e prazos.</p>
+            <div class="product-buy">
+              <strong>R$ 24,90</strong>
+              <button class="add-to-cart" data-product="planner-social" type="button">Adicionar <span>+</span></button>
+            </div>
+          </div>
+        </article>
 
-    <!-- CATÁLOGO -->
-    <section class="page inner-page" id="page-catalog">
-      <div class="page-heading">
-        <span class="eyebrow">NOSSA VITRINE</span>
-        <h1>Catálogo <em>digital.</em></h1>
-        <p>Encontre recursos para tirar suas ideias do papel.</p>
+        <article class="shop-product reveal" data-category="planejamento" data-name="Calendário de Conteúdo">
+          <div class="product-art product-art-four"><span>CONTENT STRATEGY</span><strong>30 DIAS<br>DE IDEIAS</strong><small>CALENDÁRIO EDITORIAL</small><b>04</b></div>
+          <div class="product-details">
+            <span class="product-category">PLANEJAMENTO</span>
+            <h3>Calendário de Conteúdo</h3>
+            <p>Modelo para planejar publicações do mês.</p>
+            <div class="product-buy">
+              <strong>R$ 17,90</strong>
+              <button class="add-to-cart" data-product="calendario-conteudo" type="button">Adicionar <span>+</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shop-product reveal" data-category="branding" data-name="Kit de Identidade Visual">
+          <div class="product-art product-art-five"><span>BRAND ESSENTIALS</span><strong>SUA MARCA.<br>SUA ESSÊNCIA.</strong><small>KIT DE IDENTIDADE</small><b>05</b></div>
+          <div class="product-details">
+            <span class="product-category">IDENTIDADE VISUAL</span>
+            <h3>Kit de Identidade Visual</h3>
+            <p>Direção visual, paleta e aplicações básicas.</p>
+            <div class="product-buy">
+              <strong>R$ 59,90</strong>
+              <button class="add-to-cart" data-product="kit-identidade" type="button">Adicionar <span>+</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shop-product reveal" data-category="templates" data-name="Pack de Capas para Destaques">
+          <div class="product-art product-art-six"><span>PROFILE DETAILS</span><strong>DESTAQUES<br>PERSONALIZADOS</strong><small>CAPAS PARA INSTAGRAM</small><b>06</b></div>
+          <div class="product-details">
+            <span class="product-category">TEMPLATES</span>
+            <h3>Pack de Capas para Destaques</h3>
+            <p>Capas coordenadas para deixar o perfil organizado.</p>
+            <div class="product-buy">
+              <strong>R$ 14,90</strong>
+              <button class="add-to-cart" data-product="capas-destaques" type="button">Adicionar <span>+</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shop-product reveal" data-category="servicos" data-name="Pacote de Artes para Redes Sociais">
+          <div class="product-art product-art-seven"><span>CREATIVE SERVICE</span><strong>ARTES<br>PARA SUA MARCA</strong><small>CRIAÇÃO SOB BRIEFING</small><b>07</b></div>
+          <div class="product-details">
+            <span class="product-category">SERVIÇO</span>
+            <h3>Pacote de Artes para Redes Sociais</h3>
+            <p>Criação personalizada conforme briefing e quantidade combinada.</p>
+            <div class="product-buy">
+              <strong>Sob orçamento</strong>
+              <button class="add-to-cart" data-product="pacote-artes" type="button">Adicionar <span>+</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shop-product reveal" data-category="servicos" data-name="Consultoria de Perfil">
+          <div class="product-art product-art-eight"><span>PROFILE AUDIT</span><strong>PERFIL COM<br>ESTRATÉGIA</strong><small>ANÁLISE E DIRECIONAMENTO</small><b>08</b></div>
+          <div class="product-details">
+            <span class="product-category">SERVIÇO</span>
+            <h3>Consultoria de Perfil</h3>
+            <p>Análise inicial e recomendações para sua presença digital.</p>
+            <div class="product-buy">
+              <strong>Sob orçamento</strong>
+              <button class="add-to-cart" data-product="consultoria-perfil" type="button">Adicionar <span>+</span></button>
+            </div>
+          </div>
+        </article>
       </div>
 
-      <div class="catalog-toolbar">
-        <div class="search-box">
-          <span>⌕</span>
-          <input type="search" id="searchInput" placeholder="Buscar produto...">
-        </div>
-        <select id="categoryFilter" aria-label="Filtrar categoria">
-          <option value="all">Todas as categorias</option>
-          <option value="design">Design</option>
-          <option value="marketing">Marketing</option>
-          <option value="organização">Organização</option>
+      <p class="shop-note">Os valores exibidos são exemplos iniciais e podem ser alterados no arquivo script.js. Produtos digitais são entregues após confirmação do pedido. Serviços sob orçamento serão alinhados pelo WhatsApp.</p>
+    </section>
+
+    <section class="section portfolio-section" id="portfolio">
+      <div class="section-heading reveal">
+        <span class="eyebrow">04 / NOSSO PORTFÓLIO</span>
+        <h2>Design que chama<br><span class="gradient-text">atenção.</span></h2>
+        <p>Uma seleção de conceitos visuais e projetos demonstrativos.</p>
+      </div>
+
+      <div class="portfolio-filters reveal">
+        <button class="filter-button active" data-filter="all">Todos</button>
+        <button class="filter-button" data-filter="post">Posts</button>
+        <button class="filter-button" data-filter="carousel">Carrosséis</button>
+        <button class="filter-button" data-filter="story">Stories</button>
+        <button class="filter-button" data-filter="branding">Identidade visual</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="portfolio-item reveal" data-category="post">
+          <div class="portfolio-art art-one">
+            <span>BEAUTY CONCEPT</span>
+            <strong>SUA<br>BELEZA.<br>SEU PODER.</strong>
+            <small>REALCE SUA ESSÊNCIA</small>
+            <div class="art-circle"></div>
+          </div>
+          <div class="portfolio-info"><div><h3>Campanha Beauty</h3><p>Post promocional · Conceito</p></div><span>↗</span></div>
+        </article>
+
+        <article class="portfolio-item reveal" data-category="carousel">
+          <div class="portfolio-art art-two">
+            <span>MARKETING DIGITAL</span>
+            <strong>5 PASSOS<br>PARA SUA<br>MARCA</strong>
+            <small>COMEÇAR A CRESCER</small>
+            <div class="art-number">01</div>
+          </div>
+          <div class="portfolio-info"><div><h3>Conteúdo educativo</h3><p>Carrossel · Conceito</p></div><span>↗</span></div>
+        </article>
+
+        <article class="portfolio-item reveal" data-category="story">
+          <div class="portfolio-art art-three">
+            <span>NEW COLLECTION</span>
+            <strong>YOUR<br>NEW<br>STYLE.</strong>
+            <small>COLEÇÃO ESPECIAL</small>
+            <div class="art-star">✦</div>
+          </div>
+          <div class="portfolio-info"><div><h3>Story de lançamento</h3><p>Stories · Conceito</p></div><span>↗</span></div>
+        </article>
+
+        <article class="portfolio-item reveal" data-category="branding">
+          <div class="portfolio-art art-four">
+            <span>BRAND IDENTITY</span>
+            <strong>ATELIÊ<br>MONTE.</strong>
+            <small>IDENTIDADE VISUAL</small>
+            <div class="brand-symbol">A.</div>
+          </div>
+          <div class="portfolio-info"><div><h3>Ateliê Monte</h3><p>Branding fictício · Conceito</p></div><span>↗</span></div>
+        </article>
+
+        <article class="portfolio-item reveal" data-category="post">
+          <div class="portfolio-art art-five">
+            <span>FOOD EXPERIENCE</span>
+            <strong>UM SABOR<br>INESQUECÍVEL.</strong>
+            <small>FEITO PARA VOCÊ</small>
+            <div class="food-orbit">✦</div>
+          </div>
+          <div class="portfolio-info"><div><h3>Campanha gastronômica</h3><p>Post · Conceito</p></div><span>↗</span></div>
+        </article>
+
+        <article class="portfolio-item reveal" data-category="carousel">
+          <div class="portfolio-art art-six">
+            <span>CONTENT STRATEGY</span>
+            <strong>CONTEÚDO<br>COM<br>PROPÓSITO.</strong>
+            <small>PLANEJE. CRIE. CONECTE.</small>
+            <div class="strategy-mark">RS</div>
+          </div>
+          <div class="portfolio-info"><div><h3>Estratégia de conteúdo</h3><p>Carrossel · Conceito</p></div><span>↗</span></div>
+        </article>
+      </div>
+
+      <p class="portfolio-note">Os projetos apresentados são peças demonstrativas criadas para composição do portfólio. Não representam clientes ou resultados reais.</p>
+    </section>
+
+    <section class="section process-section" id="processo">
+      <div class="section-heading centered reveal">
+        <span class="eyebrow">05 / COMO FUNCIONA</span>
+        <h2>Do planejamento<br><span class="gradient-text">à publicação.</span></h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-step reveal"><span>01</span><div class="process-line"></div><h3>Briefing</h3><p>Entendemos a marca, os objetivos e o público.</p></div>
+        <div class="process-step reveal"><span>02</span><div class="process-line"></div><h3>Planejamento</h3><p>Organizamos ideias, formatos e estratégia.</p></div>
+        <div class="process-step reveal"><span>03</span><div class="process-line"></div><h3>Criação</h3><p>Desenvolvemos os conteúdos e materiais visuais.</p></div>
+        <div class="process-step reveal"><span>04</span><div class="process-line"></div><h3>Entrega</h3><p>Apresentamos os materiais para aprovação e publicação.</p></div>
+      </div>
+    </section>
+
+    <section class="cta-section reveal">
+      <div class="cta-orb"></div>
+      <span class="eyebrow">SUA PRÓXIMA IDEIA COMEÇA AQUI</span>
+      <h2>Vamos transformar<br>sua presença digital?</h2>
+      <p>Conte um pouco sobre sua marca e vamos conversar.</p>
+      <a class="button button-light" href="#contato">Solicitar orçamento <span>↗</span></a>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="contact-content reveal">
+        <span class="eyebrow">06 / ENTRE EM CONTATO</span>
+        <h2>Vamos conversar<br><span class="gradient-text">sobre seu projeto?</span></h2>
+        <p>Preencha as informações e envie sua solicitação pelo WhatsApp.</p>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <label for="clientName">Seu nome</label>
+        <input id="clientName" name="name" type="text" placeholder="Como podemos te chamar?" required>
+
+        <label for="clientBusiness">Nome da marca ou empresa</label>
+        <input id="clientBusiness" name="business" type="text" placeholder="Nome do seu negócio">
+
+        <label for="clientService">Qual serviço você procura?</label>
+        <select id="clientService" name="service" required>
+          <option value="">Selecione um serviço</option>
+          <option>Design para redes sociais</option>
+          <option>Gestão de redes sociais</option>
+          <option>Identidade visual</option>
+          <option>Edição de Reels e vídeos</option>
+          <option>Marketing de conteúdo</option>
+          <option>Consultoria digital</option>
+          <option>Outro</option>
         </select>
-      </div>
 
-      <div class="product-grid" id="catalogProducts"></div>
-      <p class="empty-message hidden" id="emptyProducts">Nenhum produto encontrado.</p>
-    </section>
+        <label for="clientMessage">Conte um pouco sobre seu projeto</label>
+        <textarea id="clientMessage" name="message" rows="4" placeholder="Escreva sua ideia..." required></textarea>
 
-    <!-- FAVORITOS -->
-    <section class="page inner-page" id="page-favorites">
-      <div class="page-heading">
-        <span class="eyebrow">SUA SELEÇÃO</span>
-        <h1>Meus <em>favoritos.</em></h1>
-        <p>Seus produtos preferidos em um só lugar.</p>
-      </div>
-      <div class="product-grid" id="favoriteProducts"></div>
-      <p class="empty-message hidden" id="emptyFavorites">Você ainda não adicionou favoritos.</p>
-    </section>
-
-    <!-- CARRINHO -->
-    <section class="page inner-page" id="page-cart">
-      <div class="page-heading">
-        <span class="eyebrow">SUA SACOLA</span>
-        <h1>Meu <em>carrinho.</em></h1>
-        <p>Revise seus produtos antes de continuar.</p>
-      </div>
-
-      <div class="cart-layout">
-        <div class="cart-items" id="cartItems"></div>
-        <aside class="summary-card">
-          <h3>Resumo do pedido</h3>
-          <div class="summary-line"><span>Subtotal</span><strong id="cartSubtotal">R$ 0,00</strong></div>
-          <div class="summary-line"><span>Entrega</span><strong>Digital</strong></div>
-          <div class="summary-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
-          <button class="primary-button full-button" id="checkoutButton">CONTINUAR PARA PAGAMENTO ↗</button>
-          <p class="secure-note">◇ Ambiente demonstrativo. Pagamentos reais ainda não estão conectados.</p>
-        </aside>
-      </div>
-    </section>
-
-    <!-- CONTA -->
-    <section class="page inner-page" id="page-account">
-      <div class="account-layout">
-        <div class="account-intro">
-          <span class="eyebrow">ÁREA DO CLIENTE</span>
-          <h1>Sua experiência<br>começa <em>aqui.</em></h1>
-          <p>Uma área exclusiva para acompanhar sua experiência na RS Digital Shop.</p>
-          <div class="account-decoration">RS</div>
-        </div>
-
-        <div class="account-card">
-          <div class="account-tabs">
-            <button class="account-tab active" data-account-tab="register">Criar conta</button>
-            <button class="account-tab" data-account-tab="login">Entrar</button>
-          </div>
-
-          <form id="registerForm" class="account-form">
-            <h2>Crie sua conta</h2>
-            <p>Preencha os dados para começar.</p>
-            <label>Nome completo</label>
-            <input type="text" id="registerName" placeholder="Seu nome" required>
-            <label>E-mail</label>
-            <input type="email" id="registerEmail" placeholder="seuemail@email.com" required>
-            <label>Senha</label>
-            <input type="password" id="registerPassword" placeholder="Mínimo de 8 caracteres" minlength="8" required>
-            <button class="primary-button full-button" type="submit">CRIAR CONTA ↗</button>
-            <p class="form-notice">Cadastro demonstrativo. Nenhuma senha será armazenada.</p>
-          </form>
-
-          <form id="loginForm" class="account-form hidden">
-            <h2>Bem-vindo de volta</h2>
-            <p>Entre na sua área de cliente.</p>
-            <label>E-mail</label>
-            <input type="email" placeholder="seuemail@email.com" required>
-            <label>Senha</label>
-            <input type="password" placeholder="Sua senha" required>
-            <button class="primary-button full-button" type="submit">ENTRAR ↗</button>
-            <p class="form-notice">O login real será ativado após a criação do backend.</p>
-          </form>
-
-          <div id="accountMessage" class="account-message hidden"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SOBRE -->
-    <section class="page inner-page" id="page-about">
-      <div class="page-heading">
-        <span class="eyebrow">QUEM SOMOS</span>
-        <h1>O universo <em>RS.</em></h1>
-        <p>Uma loja digital criada para aproximar criatividade, praticidade e inovação.</p>
-      </div>
-      <div class="about-panel">
-        <div class="about-monogram">RS</div>
-        <div>
-          <span class="eyebrow">NOSSA PROPOSTA</span>
-          <h2>Mais possibilidades para suas ideias.</h2>
-          <p>A RS Digital Shop reúne produtos digitais pensados para apoiar projetos, organização e criatividade. Nosso objetivo é oferecer uma experiência de compra simples, agradável e com identidade própria.</p>
-          <button class="primary-button" data-go="catalog">CONHECER PRODUTOS ↗</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTATO -->
-    <section class="page inner-page" id="page-contact">
-      <div class="page-heading">
-        <span class="eyebrow">FALE CONOSCO</span>
-        <h1>Vamos <em>conversar?</em></h1>
-        <p>Entre em contato com a RS Digital Shop.</p>
-      </div>
-      <div class="contact-card">
-        <div class="contact-icon">✉</div>
-        <h2>Estamos à disposição.</h2>
-        <p>Envie sua mensagem pelo WhatsApp.</p>
-        <a class="primary-button contact-link" href="https://wa.me/5561995017354" target="_blank" rel="noopener">FALAR PELO WHATSAPP ↗</a>
-      </div>
+        <button class="button button-primary submit-button" type="submit">Enviar pelo WhatsApp <span>↗</span></button>
+        <p class="form-note">Ao enviar, você será direcionado ao WhatsApp para revisar e enviar a mensagem.</p>
+      </form>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="footer-main">
-      <a href="#" class="logo footer-logo" data-page="home">
-        <span class="logo-symbol">RS</span>
-        <span class="logo-name">DIGITAL <b>SHOP</b></span>
-      </a>
-      <p>Ideias digitais. Novas possibilidades.</p>
-      <div class="footer-links">
-        <a href="#" data-page="catalog">Produtos</a>
-        <a href="#" data-page="about">Sobre</a>
-        <a href="#" data-page="contact">Contato</a>
-        <a href="#" data-page="account">Minha conta</a>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Carrinho de compras" aria-hidden="true">
+    <div class="cart-heading">
+      <div>
+        <span class="eyebrow">RS STUDIO</span>
+        <h2>Seu carrinho</h2>
       </div>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Fechar carrinho">×</button>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 RS Digital Shop. Todos os direitos reservados.</span>
-      <span>VERMELHO • DOURADO • BRANCO</span>
+
+    <div class="cart-lines" id="cartLines">
+      <p class="cart-empty">Seu carrinho está vazio.</p>
     </div>
+
+    <div class="cart-summary">
+      <div><span>Subtotal</span><strong id="cartSubtotal">R$ 0,00</strong></div>
+      <p>O pedido será enviado para confirmação pelo WhatsApp.</p>
+      <button class="button button-primary cart-checkout" id="checkoutButton" type="button">Finalizar pedido <span>↗</span></button>
+      <button class="cart-clear" id="clearCart" type="button">Limpar carrinho</button>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <a href="#inicio" class="logo">RS<span>.</span><small>STUDIO</small></a>
+    <p>Estratégia, criatividade, produtos digitais e presença digital.</p>
+    <div class="footer-links"><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#contato">Contato</a></div>
+    <small>© <span id="year"></span> RS Studio. Todos os direitos reservados.</small>
   </footer>
 
-  <!-- MODAL DE PAGAMENTO -->
-  <div class="modal-overlay hidden" id="paymentModal">
-    <div class="modal-card payment-card">
-      <button class="modal-close" data-close="paymentModal" aria-label="Fechar">×</button>
-      <span class="eyebrow">FINALIZAÇÃO</span>
-      <h2>Escolha como deseja pagar.</h2>
-      <p class="modal-description">Selecione uma forma de pagamento para continuar.</p>
+  <button class="back-top" id="backTop" aria-label="Voltar ao topo">↑</button>
 
-      <div class="payment-options">
-        <button class="payment-option" id="pixOption">
-          <span class="payment-symbol">◇</span>
-          <span><strong>Pix</strong><small>QR Code e código de pagamento após integração</small></span>
-          <span>›</span>
-        </button>
-        <button class="payment-option" id="cardOption">
-          <span class="payment-symbol">▣</span>
-          <span><strong>Cartão</strong><small>Checkout seguro do provedor de pagamentos</small></span>
-          <span>›</span>
-        </button>
-      </div>
-
-      <div id="pixDetails" class="payment-details hidden">
-        <h3>Pagamento por Pix</h3>
-        <p>Chave Pix cadastrada para a loja:</p>
-        <div class="pix-key">
-          <code id="pixKeyText">61995017354</code>
-          <button id="copyPixButton">COPIAR</button>
-        </div>
-        <p class="form-notice">Esta é apenas a exibição da chave. O pedido não será confirmado automaticamente. A cobrança com QR Code e a confirmação precisam ser conectadas ao provedor.</p>
-      </div>
-
-      <div id="cardDetails" class="payment-details hidden">
-        <h3>Pagamento com cartão</h3>
-        <p>O pagamento por cartão será realizado em uma página segura do provedor.</p>
-        <div class="secure-checkout">
-          <span>▣</span>
-          <div><strong>Checkout protegido</strong><small>Os dados do cartão não serão coletados por esta loja.</small></div>
-        </div>
-        <p class="form-notice">Integração ainda não configurada. Nenhum pagamento será enviado neste momento.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="toast" id="toast"></div>
-
-  <script src="script.js"></script>
 </body>
 </html>
