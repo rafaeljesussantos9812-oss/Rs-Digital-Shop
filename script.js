@@ -4,8 +4,8 @@
 // ==========================================
 
 // CONFIGURAÇÕES
-const PIX_KEY = "SUA_CHAVE_PIX_AQUI";
-const WHATSAPP_NUMBER = ""; // Exemplo: 5561999999999
+const PIX_KEY = "(61)995017354";
+const WHATSAPP_NUMBER = "(61)995017354"; // Exemplo: 5561999999999
 
 // ==========================================
 // PRODUTOS
@@ -504,7 +504,7 @@ function openWhatsApp(event) {
         return;
     }
 
-    if (!/^\d{12,13}$/.test(WHATSAPP_NUMBER)) {
+    if (!/^\d{12,13}$/.test(61)995017354) {
         showToast("Confira o número de WhatsApp configurado.");
         return;
     }
@@ -514,7 +514,7 @@ function openWhatsApp(event) {
     );
 
     window.open(
-        `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`,
+        `https://wa.me/${(61)995017354}?text=${Olá! Gostaria de saber mais sobre os produtos da RS Digital Shop}`,
         "_blank",
         "noopener,noreferrer"
     );
