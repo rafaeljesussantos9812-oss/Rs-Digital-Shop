@@ -463,8 +463,8 @@ function checkout() {
     pixTotal.textContent = money(getTotal());
 
     pixKeyDisplay.textContent =
-        PIX_KEY === "SUA_CHAVE_PIX_AQUI"
-            ? "Configure sua chave no JavaScript"
+        PIX_KEY === "61995017354"
+            ? "61995017354"
             : PIX_KEY;
 
     toggleCart();
@@ -478,9 +478,9 @@ function closePix() {
 async function copyPix() {
     if (
         !PIX_KEY ||
-        PIX_KEY === "SUA_CHAVE_PIX_AQUI"
+        PIX_KEY ==="61995017354"
     ) {
-        showToast("Configure sua chave Pix primeiro.");
+        showToast("61995017354");
         return;
     }
 
