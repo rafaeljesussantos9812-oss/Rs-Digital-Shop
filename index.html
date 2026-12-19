@@ -1,317 +1,311 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="RS Digital Shop: produtos digitais, criatividade e soluções para transformar suas ideias.">
-  <meta name="theme-color" content="#741b27">
+  <meta name="description" content="RS Digital Shop: produtos digitais para transformar suas ideias.">
   <title>RS Digital Shop | Sua loja digital</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
-
 <body>
 
   <div class="announcement">
-    <p>RS DIGITAL SHOP <span>•</span> Produtos digitais para suas ideias crescerem</p>
+    <span>RS DIGITAL SHOP</span>
+    <span>Seu próximo projeto começa aqui.</span>
   </div>
 
   <header class="header">
-    <div class="container header-content">
+    <a href="#" class="logo" data-page="home">
+      <span class="logo-symbol">RS</span>
+      <span class="logo-name">DIGITAL <b>SHOP</b></span>
+    </a>
 
-      <a href="#" class="logo">
-        <span class="logo-mark">RS</span>
-        <span class="logo-name">DIGITAL <strong>SHOP</strong></span>
-      </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
 
-      <nav class="navigation" id="navigation">
-        <a href="#inicio">Início</a>
-        <a href="#catalogo">Produtos</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#contato">Contato</a>
-      </nav>
+    <nav class="navigation" id="navigation">
+      <a href="#" class="nav-link active" data-page="home">Início</a>
+      <a href="#" class="nav-link" data-page="catalog">Produtos</a>
+      <a href="#" class="nav-link" data-page="about">Sobre</a>
+      <a href="#" class="nav-link" data-page="contact">Contato</a>
+    </nav>
 
-      <div class="header-actions">
-        <button class="icon-button" onclick="toggleFavorites()" aria-label="Favoritos">
-          ♡ <span id="favorites-count">0</span>
-        </button>
-
-        <button class="cart-button" onclick="toggleCart()">
-          <span>🛒</span>
-          <span>Carrinho</span>
-          <span class="cart-count" id="cart-count">0</span>
-        </button>
-
-        <button class="menu-button" onclick="toggleMenu()" aria-label="Abrir menu">☰</button>
-      </div>
-
+    <div class="header-actions">
+      <button class="icon-button" id="favoritesButton" aria-label="Favoritos">
+        ♡ <span class="counter" id="favoriteCount">0</span>
+      </button>
+      <button class="icon-button" id="accountButton" aria-label="Minha conta">♙</button>
+      <button class="cart-button" id="cartButton">
+        <span>🛒</span> Carrinho <span class="counter" id="cartCount">0</span>
+      </button>
     </div>
   </header>
 
   <main>
-
-    <section class="hero" id="inicio">
-      <div class="container hero-content">
-
-        <div class="hero-text">
-          <span class="eyebrow">O UNIVERSO DIGITAL COMEÇA AQUI</span>
-
-          <h1>
-            Ideias que se tornam
-            <span>possibilidades.</span>
-          </h1>
-
-          <p>
-            Descubra produtos digitais, ferramentas e materiais
-            criativos para elevar seus projetos a outro nível.
-          </p>
-
+    <!-- INÍCIO -->
+    <section class="page active" id="page-home">
+      <section class="hero">
+        <div class="hero-content reveal">
+          <span class="eyebrow"><span></span> EXCLUSIVIDADE DIGITAL</span>
+          <h1>Ideias que<br>se transformam em <em>resultados.</em></h1>
+          <p>Descubra produtos digitais selecionados para deixar seus projetos mais criativos, profissionais e organizados.</p>
           <div class="hero-actions">
-            <a href="#catalogo" class="button button-gold">Explorar produtos</a>
-            <a href="#sobre" class="button button-outline">Conhecer a loja</a>
+            <button class="primary-button" data-go="catalog">EXPLORAR PRODUTOS <span>↗</span></button>
+            <button class="text-button" data-go="about">Conheça a loja</button>
           </div>
-
-          <div class="hero-details">
-            <div>
-              <strong>100%</strong>
-              <span>Digital</span>
-            </div>
-            <div>
-              <strong>Prático</strong>
-              <span>Fácil acesso</span>
-            </div>
-            <div>
-              <strong>RS</strong>
-              <span>Digital Shop</span>
-            </div>
+          <div class="hero-note">
+            <span class="gold-line"></span>
+            <span>CRIATIVIDADE • QUALIDADE • INOVAÇÃO</span>
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="hero-glow"></div>
+        <div class="hero-visual reveal">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
           <div class="hero-card">
-            <span class="hero-card-label">RS DIGITAL COLLECTION</span>
-            <div class="hero-card-symbol">RS</div>
-            <div class="hero-card-line"></div>
-            <h2>Seu próximo projeto começa aqui.</h2>
-            <span class="hero-card-bottom">CRIATIVIDADE • TECNOLOGIA • INOVAÇÃO</span>
+            <span class="hero-card-label">RS DIGITAL SHOP</span>
+            <div class="hero-card-monogram">RS</div>
+            <div class="hero-card-bottom">
+              <span>EXPERIÊNCIA DIGITAL</span>
+              <span>2026</span>
+            </div>
           </div>
-          <div class="floating-tag tag-one">Design digital</div>
-          <div class="floating-tag tag-two">Novas possibilidades</div>
+          <div class="floating-tag tag-top">✦ DESIGN PREMIUM</div>
+          <div class="floating-tag tag-bottom">CRIATIVIDADE SEM LIMITES</div>
         </div>
+      </section>
 
-      </div>
-    </section>
+      <section class="benefits">
+        <div class="benefit"><span class="benefit-icon">✧</span><div><strong>Produtos digitais</strong><small>Praticidade para seus projetos</small></div></div>
+        <div class="benefit"><span class="benefit-icon">◇</span><div><strong>Compra simplificada</strong><small>Uma experiência fácil e intuitiva</small></div></div>
+        <div class="benefit"><span class="benefit-icon">✦</span><div><strong>Visual profissional</strong><small>Recursos para suas ideias</small></div></div>
+      </section>
 
-    <section class="benefits">
-      <div class="container benefits-grid">
-        <div class="benefit">
-          <span class="benefit-icon">✦</span>
-          <div><strong>Produtos digitais</strong><small>Acesso prático</small></div>
-        </div>
-
-        <div class="benefit">
-          <span class="benefit-icon">◇</span>
-          <div><strong>Compra simplificada</strong><small>Experiência intuitiva</small></div>
-        </div>
-
-        <div class="benefit">
-          <span class="benefit-icon">◎</span>
-          <div><strong>Atendimento</strong><small>Suporte pelo WhatsApp</small></div>
-        </div>
-
-        <div class="benefit">
-          <span class="benefit-icon">✧</span>
-          <div><strong>Novidades</strong><small>Novos produtos na loja</small></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="catalog section" id="catalogo">
-      <div class="container">
-
+      <section class="section featured-section">
         <div class="section-heading">
           <div>
-            <span class="eyebrow">NOSSA VITRINE</span>
-            <h2>Explore nossa <span>coleção.</span></h2>
-            <p>Encontre materiais digitais para seus projetos.</p>
+            <span class="eyebrow">SELEÇÃO ESPECIAL</span>
+            <h2>Escolhas em <em>destaque.</em></h2>
           </div>
-          <span class="collection-label">RS COLLECTION</span>
+          <button class="text-button" data-go="catalog">Ver todos os produtos ↗</button>
         </div>
+        <div class="product-grid" id="featuredProducts"></div>
+      </section>
 
-        <div class="catalog-tools">
-          <div class="search-box">
-            <span>⌕</span>
-            <input type="search" id="product-search" placeholder="Buscar produtos...">
-          </div>
-
-          <select id="product-sort" aria-label="Ordenar produtos">
-            <option value="featured">Mais relevantes</option>
-            <option value="lowest">Menor preço</option>
-            <option value="highest">Maior preço</option>
-            <option value="name">Nome A-Z</option>
-          </select>
+      <section class="promo-banner">
+        <div>
+          <span class="eyebrow">RS DIGITAL SHOP</span>
+          <h2>Seu próximo projeto merece um toque especial.</h2>
+          <p>Explore nossa seleção de produtos digitais.</p>
         </div>
+        <button class="light-button" data-go="catalog">Explorar catálogo ↗</button>
+        <div class="promo-decoration">RS</div>
+      </section>
+    </section>
 
-        <div class="category-filters">
-          <button class="filter-button active" onclick="filterProducts('todos', this)">Todos</button>
-          <button class="filter-button" onclick="filterProducts('design', this)">Design</button>
-          <button class="filter-button" onclick="filterProducts('marketing', this)">Marketing</button>
-          <button class="filter-button" onclick="filterProducts('outros', this)">Outros</button>
-        </div>
+    <!-- CATÁLOGO -->
+    <section class="page inner-page" id="page-catalog">
+      <div class="page-heading">
+        <span class="eyebrow">NOSSA VITRINE</span>
+        <h1>Catálogo <em>digital.</em></h1>
+        <p>Encontre recursos para tirar suas ideias do papel.</p>
+      </div>
 
-        <div class="products-grid" id="products-grid"></div>
-
-        <div class="empty-products" id="empty-products" hidden>
+      <div class="catalog-toolbar">
+        <div class="search-box">
           <span>⌕</span>
-          <h3>Nenhum produto encontrado</h3>
-          <p>Tente outra busca ou escolha uma categoria diferente.</p>
+          <input type="search" id="searchInput" placeholder="Buscar produto...">
         </div>
+        <select id="categoryFilter" aria-label="Filtrar categoria">
+          <option value="all">Todas as categorias</option>
+          <option value="design">Design</option>
+          <option value="marketing">Marketing</option>
+          <option value="organização">Organização</option>
+        </select>
+      </div>
 
+      <div class="product-grid" id="catalogProducts"></div>
+      <p class="empty-message hidden" id="emptyProducts">Nenhum produto encontrado.</p>
+    </section>
+
+    <!-- FAVORITOS -->
+    <section class="page inner-page" id="page-favorites">
+      <div class="page-heading">
+        <span class="eyebrow">SUA SELEÇÃO</span>
+        <h1>Meus <em>favoritos.</em></h1>
+        <p>Seus produtos preferidos em um só lugar.</p>
+      </div>
+      <div class="product-grid" id="favoriteProducts"></div>
+      <p class="empty-message hidden" id="emptyFavorites">Você ainda não adicionou favoritos.</p>
+    </section>
+
+    <!-- CARRINHO -->
+    <section class="page inner-page" id="page-cart">
+      <div class="page-heading">
+        <span class="eyebrow">SUA SACOLA</span>
+        <h1>Meu <em>carrinho.</em></h1>
+        <p>Revise seus produtos antes de continuar.</p>
+      </div>
+
+      <div class="cart-layout">
+        <div class="cart-items" id="cartItems"></div>
+        <aside class="summary-card">
+          <h3>Resumo do pedido</h3>
+          <div class="summary-line"><span>Subtotal</span><strong id="cartSubtotal">R$ 0,00</strong></div>
+          <div class="summary-line"><span>Entrega</span><strong>Digital</strong></div>
+          <div class="summary-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+          <button class="primary-button full-button" id="checkoutButton">CONTINUAR PARA PAGAMENTO ↗</button>
+          <p class="secure-note">◇ Ambiente demonstrativo. Pagamentos reais ainda não estão conectados.</p>
+        </aside>
       </div>
     </section>
 
-    <section class="about section" id="sobre">
-      <div class="container about-content">
-        <div class="about-symbol">RS</div>
+    <!-- CONTA -->
+    <section class="page inner-page" id="page-account">
+      <div class="account-layout">
+        <div class="account-intro">
+          <span class="eyebrow">ÁREA DO CLIENTE</span>
+          <h1>Sua experiência<br>começa <em>aqui.</em></h1>
+          <p>Uma área exclusiva para acompanhar sua experiência na RS Digital Shop.</p>
+          <div class="account-decoration">RS</div>
+        </div>
+
+        <div class="account-card">
+          <div class="account-tabs">
+            <button class="account-tab active" data-account-tab="register">Criar conta</button>
+            <button class="account-tab" data-account-tab="login">Entrar</button>
+          </div>
+
+          <form id="registerForm" class="account-form">
+            <h2>Crie sua conta</h2>
+            <p>Preencha os dados para começar.</p>
+            <label>Nome completo</label>
+            <input type="text" id="registerName" placeholder="Seu nome" required>
+            <label>E-mail</label>
+            <input type="email" id="registerEmail" placeholder="seuemail@email.com" required>
+            <label>Senha</label>
+            <input type="password" id="registerPassword" placeholder="Mínimo de 8 caracteres" minlength="8" required>
+            <button class="primary-button full-button" type="submit">CRIAR CONTA ↗</button>
+            <p class="form-notice">Cadastro demonstrativo. Nenhuma senha será armazenada.</p>
+          </form>
+
+          <form id="loginForm" class="account-form hidden">
+            <h2>Bem-vindo de volta</h2>
+            <p>Entre na sua área de cliente.</p>
+            <label>E-mail</label>
+            <input type="email" placeholder="seuemail@email.com" required>
+            <label>Senha</label>
+            <input type="password" placeholder="Sua senha" required>
+            <button class="primary-button full-button" type="submit">ENTRAR ↗</button>
+            <p class="form-notice">O login real será ativado após a criação do backend.</p>
+          </form>
+
+          <div id="accountMessage" class="account-message hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="page inner-page" id="page-about">
+      <div class="page-heading">
+        <span class="eyebrow">QUEM SOMOS</span>
+        <h1>O universo <em>RS.</em></h1>
+        <p>Uma loja digital criada para aproximar criatividade, praticidade e inovação.</p>
+      </div>
+      <div class="about-panel">
+        <div class="about-monogram">RS</div>
         <div>
-          <span class="eyebrow">SOBRE A LOJA</span>
-          <h2>O digital com uma nova <span>perspectiva.</span></h2>
-          <p>
-            A RS Digital Shop reúne materiais e soluções digitais
-            para quem busca praticidade, criatividade e novas ideias.
-            Nosso objetivo é oferecer uma experiência simples e organizada.
-          </p>
-          <a href="#catalogo" class="text-link">Conheça os produtos →</a>
+          <span class="eyebrow">NOSSA PROPOSTA</span>
+          <h2>Mais possibilidades para suas ideias.</h2>
+          <p>A RS Digital Shop reúne produtos digitais pensados para apoiar projetos, organização e criatividade. Nosso objetivo é oferecer uma experiência de compra simples, agradável e com identidade própria.</p>
+          <button class="primary-button" data-go="catalog">CONHECER PRODUTOS ↗</button>
         </div>
       </div>
     </section>
 
-    <section class="contact section" id="contato">
-      <div class="container contact-content">
-        <div>
-          <span class="eyebrow">FALE CONOSCO</span>
-          <h2>Estamos aqui para <span>ajudar.</span></h2>
-          <p>Precisa de informações sobre um produto? Entre em contato.</p>
-        </div>
-        <button class="button button-gold" onclick="openWhatsApp()">Conversar pelo WhatsApp</button>
+    <!-- CONTATO -->
+    <section class="page inner-page" id="page-contact">
+      <div class="page-heading">
+        <span class="eyebrow">FALE CONOSCO</span>
+        <h1>Vamos <em>conversar?</em></h1>
+        <p>Entre em contato com a RS Digital Shop.</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">✉</div>
+        <h2>Estamos à disposição.</h2>
+        <p>Envie sua mensagem pelo WhatsApp.</p>
+        <a class="primary-button contact-link" href="https://wa.me/5561995017354" target="_blank" rel="noopener">FALAR PELO WHATSAPP ↗</a>
       </div>
     </section>
-
   </main>
 
   <footer class="footer">
-    <div class="container footer-content">
-      <a href="#" class="logo">
-        <span class="logo-mark">RS</span>
-        <span class="logo-name">DIGITAL <strong>SHOP</strong></span>
+    <div class="footer-main">
+      <a href="#" class="logo footer-logo" data-page="home">
+        <span class="logo-symbol">RS</span>
+        <span class="logo-name">DIGITAL <b>SHOP</b></span>
       </a>
-      <p>© <span id="current-year"></span> RS Digital Shop. Todos os direitos reservados.</p>
+      <p>Ideias digitais. Novas possibilidades.</p>
+      <div class="footer-links">
+        <a href="#" data-page="catalog">Produtos</a>
+        <a href="#" data-page="about">Sobre</a>
+        <a href="#" data-page="contact">Contato</a>
+        <a href="#" data-page="account">Minha conta</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RS Digital Shop. Todos os direitos reservados.</span>
+      <span>VERMELHO • DOURADO • BRANCO</span>
     </div>
   </footer>
 
-  <!-- FUNDO DO CARRINHO -->
-  <div class="overlay" id="overlay" onclick="toggleCart()"></div>
-
-  <!-- CARRINHO -->
-  <aside class="cart-panel" id="cart-panel">
-    <div class="panel-header">
-      <div>
-        <span class="eyebrow">SUA SELEÇÃO</span>
-        <h2>Meu carrinho</h2>
-      </div>
-      <button class="close-button" onclick="toggleCart()">×</button>
-    </div>
-
-    <div class="cart-items" id="cart-items"></div>
-
-    <div class="cart-footer">
-      <div class="total-line">
-        <span>Total</span>
-        <strong id="cart-total">R$ 0,00</strong>
-      </div>
-      <button class="button button-gold full-button" onclick="checkout()">Continuar para pagamento</button>
-      <button class="continue-button" onclick="toggleCart()">Continuar comprando</button>
-    </div>
-  </aside>
-
-  <!-- FAVORITOS -->
-  <div class="modal" id="favorites-modal">
-    <div class="modal-card">
-      <div class="panel-header">
-        <div>
-          <span class="eyebrow">SUA LISTA</span>
-          <h2>Meus favoritos</h2>
-        </div>
-        <button class="close-button" onclick="closeModal('favorites-modal')">×</button>
-      </div>
-      <div id="favorites-list" class="favorites-list"></div>
-    </div>
-  </div>
-
-  <!-- PAGAMENTO -->
-  <div class="modal" id="pix-modal">
+  <!-- MODAL DE PAGAMENTO -->
+  <div class="modal-overlay hidden" id="paymentModal">
     <div class="modal-card payment-card">
-
-      <div class="panel-header">
-        <div>
-          <span class="eyebrow">FINALIZAÇÃO</span>
-          <h2>Pagamento</h2>
-        </div>
-        <button class="close-button" onclick="closeModal('pix-modal')">×</button>
-      </div>
-
-      <div class="payment-total">
-        <span>Valor do pedido</span>
-        <strong id="pix-total">R$ 0,00</strong>
-      </div>
+      <button class="modal-close" data-close="paymentModal" aria-label="Fechar">×</button>
+      <span class="eyebrow">FINALIZAÇÃO</span>
+      <h2>Escolha como deseja pagar.</h2>
+      <p class="modal-description">Selecione uma forma de pagamento para continuar.</p>
 
       <div class="payment-options">
-        <button class="payment-option active" onclick="selectPayment('pix')">Pix</button>
-        <button class="payment-option" onclick="selectPayment('card')">Cartão</button>
+        <button class="payment-option" id="pixOption">
+          <span class="payment-symbol">◇</span>
+          <span><strong>Pix</strong><small>QR Code e código de pagamento após integração</small></span>
+          <span>›</span>
+        </button>
+        <button class="payment-option" id="cardOption">
+          <span class="payment-symbol">▣</span>
+          <span><strong>Cartão</strong><small>Checkout seguro do provedor de pagamentos</small></span>
+          <span>›</span>
+        </button>
       </div>
 
-      <div id="pix-section" class="payment-section">
-        <h3>Pagamento via Pix</h3>
-        <p>Utilize a chave Pix abaixo no aplicativo do seu banco.</p>
-
+      <div id="pixDetails" class="payment-details hidden">
+        <h3>Pagamento por Pix</h3>
+        <p>Chave Pix cadastrada para a loja:</p>
         <div class="pix-key">
-          <span id="pix-key-display">61995017354</span>
-          <button onclick="copyPix()">Copiar</button>
+          <code id="pixKeyText">61995017354</code>
+          <button id="copyPixButton">COPIAR</button>
         </div>
-
-        <p class="payment-notice">
-          A cópia da chave não confirma o pagamento. A confirmação
-          deverá ser feita pelo sistema de pagamento integrado.
-        </p>
-
-        <button class="button button-gold full-button" onclick="openWhatsApp()">
-          Falar com a loja
-        </button>
+        <p class="form-notice">Esta é apenas a exibição da chave. O pedido não será confirmado automaticamente. A cobrança com QR Code e a confirmação precisam ser conectadas ao provedor.</p>
       </div>
 
-      <div id="card-section" class="payment-section" hidden>
+      <div id="cardDetails" class="payment-details hidden">
         <h3>Pagamento com cartão</h3>
-        <p>O pagamento deverá ser realizado em um ambiente seguro de um provedor de pagamentos.</p>
-
-        <button class="button button-gold full-button" onclick="startCardPayment()">
-          Ir para pagamento seguro
-        </button>
-        <p class="payment-notice">
-          A integração com um provedor precisa ser configurada no servidor.
-        </p>
+        <p>O pagamento por cartão será realizado em uma página segura do provedor.</p>
+        <div class="secure-checkout">
+          <span>▣</span>
+          <div><strong>Checkout protegido</strong><small>Os dados do cartão não serão coletados por esta loja.</small></div>
+        </div>
+        <p class="form-notice">Integração ainda não configurada. Nenhum pagamento será enviado neste momento.</p>
       </div>
-
     </div>
   </div>
 
   <div class="toast" id="toast"></div>
 
+  <script src="script.js"></script>
 </body>
 </html>
