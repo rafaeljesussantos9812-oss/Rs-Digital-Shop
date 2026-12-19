@@ -463,7 +463,7 @@ function checkout() {
     pixTotal.textContent = money(getTotal());
 
     pixKeyDisplay.textContent =
-        PIX_KEY === "61995017354"
+        PIX_KEY === "PIX_KEY"
             ? "61995017354"
             : PIX_KEY;
 
@@ -478,7 +478,7 @@ function closePix() {
 async function copyPix() {
     if (
         !PIX_KEY ||
-        PIX_KEY ==="61995017354"
+        PIX_KEY ==="PIX_KEY"
     ) {
         showToast("61995017354");
         return;
